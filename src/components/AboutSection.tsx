@@ -7,25 +7,25 @@ const AboutSection = () => {
     triggerOnce: true,
     threshold: 0.1
   });
-  
+
   const team = [
     {
-      name: 'Atharv Agrawal',
-      role: 'Club Head',
+      name: 'Samman Verma',
+      role: 'President',
       image: 'https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg'
     },
     {
-      name: 'Samman Verma',
-      role: 'Secretary',
+      name: 'Atharva Agrawal',
+      role: 'Club Head',
       image: 'https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg'
     },
     {
-      name: 'Ishan Jaiswal',
-      role: 'President',
+      name: 'Shivansh',
+      role: 'Secretary',
       image: 'https://images.pexels.com/photos/762020/pexels-photo-762020.jpeg'
     }
   ];
-  
+
   const features = [
     {
       icon: <Lightbulb className="w-8 h-8 text-primary-600" />,
@@ -48,12 +48,12 @@ const AboutSection = () => {
       description: 'Striving for excellence in all endeavors and celebrating achievements.'
     }
   ];
-  
+
   return (
     <section id="about" className="section bg-white dark:bg-gray-900">
       <div className="container" ref={ref}>
         <div className="text-center mb-16">
-          <motion.h2 
+          <motion.h2
             initial={{ opacity: 0, y: -20 }}
             animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: -20 }}
             transition={{ duration: 0.5 }}
@@ -72,7 +72,7 @@ const AboutSection = () => {
             learn through hands-on projects in science, technology, engineering, and mathematics.
           </motion.p>
         </div>
-        
+
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
           {features.map((feature, index) => (
             <motion.div
@@ -92,7 +92,7 @@ const AboutSection = () => {
             </motion.div>
           ))}
         </div>
-        
+
         <div className="text-center mb-12">
           <motion.h3
             initial={{ opacity: 0, y: -20 }}
