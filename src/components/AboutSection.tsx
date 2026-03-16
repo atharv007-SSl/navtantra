@@ -10,18 +10,18 @@ const AboutSection = () => {
   
   const team = [
     {
-      name: 'Atharv Agrawal',
-      role: 'Club Head',
+      name: 'Samman Verma',
+      role: 'President',
       image: 'https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg'
     },
     {
-      name: 'Samman Verma',
-      role: 'Secretary',
+      name: 'Atharva Agrawal',
+      role: 'Club Head',
       image: 'https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg'
     },
     {
-      name: 'Ishan Jaiswal',
-      role: 'President',
+      name: 'Shivansh',
+      role: 'Secreatry',
       image: 'https://images.pexels.com/photos/762020/pexels-photo-762020.jpeg'
     }
   ];
